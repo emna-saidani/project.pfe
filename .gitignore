@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Environnement virtuel
+projet1/
+venv/
+
+# Données industrielles
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Images temporaires
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Logs
+*.log
+
+# Bases locales
+*.db
